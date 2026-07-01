@@ -1,6 +1,8 @@
 plugins {
     id 'org.jetbrains.kotlin.jvm' version '1.9.0'
     id 'application'
+    id 'java'
+    id 'jacoco'
 }
 
 group = 'org.example'
@@ -11,11 +13,9 @@ repositories {
 }
 
 dependencies {
-    testImplementation 'org.jetbrains.kotlin:kotlin-test'
-}
 
-test {
-    useJUnitPlatform()
+    testImplementation 'junit:junit:4.12'
+
 }
 
 kotlin {
@@ -25,3 +25,6 @@ kotlin {
 application {
     mainClassName = 'MainKt'
 }
+//
+//Библиотека -> код который подключаешь к проекту и используешь как хочешь
+//Фреймворк - это библиотека, у нее есть правила по которым мы должны писать код - иначе не сработает.
